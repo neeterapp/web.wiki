@@ -8,4 +8,4 @@ Here you can check out the official docs for *self hosting* your own Neeter Serv
 
 **Install steps:**
 
-For self hosting a Neeter Server click [here](https://github.com/justkorudev/neeter/wiki/Neeter-Server), for self hosting a Neeter Client click [here](https://github.com/justkorudev/neeter/wiki/Neeter-Client) and for self hosting a Neeter Hub click [here](https://github.com/justkorudev/neeter/wiki/Neeter-Hub).
+For self hosting a Neeter Server click [here](https://github.com/neeterapp/app/wiki/Neeter-Server), for self hosting a Neeter Client click [here](https://github.com/neeterapp/app/wiki/Neeter-Client) and for self hosting a Neeter Hub click [here](https://github.com/neeterapp/app/wiki/Neeter-Hub).
